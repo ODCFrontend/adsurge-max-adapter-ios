@@ -13,7 +13,7 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.0.2"),
+    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.1.0"),
     .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", "12.0.0"..<"99.0.0"),
   ],
   targets: [
@@ -29,8 +29,8 @@ let package = Package(
     .binaryTarget(
       name: "AdSurgeADNAdapterForMAX",
       url:
-        "https://github.com/ODCFrontend/adsurge-max-adapter-ios/releases/download/2.0.200/AdSurgeADNAdapterForMAX.zip",
-      checksum: "41fd616449d36571935380f3e57a79146a83a7d34b7c93cfb387bc0448d58ffe"
+        "https://github.com/ODCFrontend/adsurge-max-adapter-ios/releases/download/2.1.0/AdSurgeADNAdapterForMAX.zip",
+      checksum: "2e0364f5a770629eefd927e52a4f6c2f7a89e171691b885a7def7ca015246465"
     ),
   ]
 )
