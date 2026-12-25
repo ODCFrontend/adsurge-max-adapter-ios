@@ -30,7 +30,7 @@ let package = Package(
       name: "AdSurgeADNAdapterForMAX",
       url:
         "https://github.com/ODCFrontend/adsurge-max-adapter-ios/releases/download/2.1.0/AdSurgeADNAdapterForMAX.zip",
-      checksum: "2e0364f5a770629eefd927e52a4f6c2f7a89e171691b885a7def7ca015246465"
+      checksum: "81de2e1aa7f52a74cf6f47586a54fd24ed1ec18a5d111b38121458b7015eb647"
     ),
   ]
 )
